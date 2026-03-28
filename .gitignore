@@ -1,0 +1,44 @@
+# Environnements Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environnement conda
+anaconda3/
+envs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+!notebooks/*.ipynb
+
+# Données (trop volumineuses)
+data/IMDB Dataset.csv
+data/imdb_dataset_complete.csv
+*.csv
+
+# Modèles (fichiers binaires)
+models/*.pkl
+models/*.joblib
+
+# Résultats (peuvent être régénérés)
+results/*.png
+results/*.txt
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
