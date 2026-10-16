@@ -42,3 +42,7 @@ desktop.ini
 
 # Logs
 *.log
+# Résultats affichés dans le README
+!results/
+!results/*.png
+!results/model_performance.txt

@@ -65,7 +65,7 @@ class DataLoader:
     
     def split_data(self, test_size=0.2, random_state=42):
         """
-        Divise les données en ensembles d'entraînement et de testP
+        Divise les données en ensembles d'entraînement et de test
         
         Parameters:
         test_size (float): Proportion des données pour le test

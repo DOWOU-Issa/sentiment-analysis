@@ -1,0 +1,8 @@
+Analyse de sentiments - critiques IMDb
+
+Entraînement / test : 40000 / 10000
+Meilleur modèle : Logistic Regression
+
+Logistic Regression  0.8851
+Naive Bayes          0.8518
+Random Forest        0.8490
